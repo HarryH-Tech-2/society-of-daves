@@ -5,7 +5,18 @@
   "outputDirectory": "public",
   "cleanUrls": true,
   "rewrites": [
-    { "source": "/badge/:name", "destination": "/api/share?name=:name" }
+    {
+      "source": "/badge/:name",
+      "destination": "/api/share?name=:name"
+    },
+    {
+      "source": "/board",
+      "destination": "/api/board"
+    },
+    {
+      "source": "/board/:id(d+)",
+      "destination": "/api/board?post=:id"
+    }
   ],
   "functions": {
     "api/badge.js": {

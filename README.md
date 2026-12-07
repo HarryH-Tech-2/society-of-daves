@@ -22,6 +22,8 @@ api/                    Vercel Functions (server side)
   stripe-webhook.js     POST /api/stripe-webhook -> Stripe events -> Resend list + welcome email
   manage.js             GET  /api/manage        -> redirects to Stripe's customer portal
   cron/daily.js         POST /api/cron/daily    -> delivers and ends gift memberships
+  board.js              /board, /board/<id>, POST /api/board -> the members' message board
+content/dispatch/       One file per issue of The Dave Dispatch (the monthly newsletter)
 lib/                    The logic behind those functions (tested in test/)
 ```
 
@@ -96,6 +98,25 @@ Setup:
 - Test it in Stripe test mode: buy a gift with "Straight away" and check that both emails arrive. Then buy one with a date of tomorrow, and run the workflow by hand the next day.
 
 **Watch the Resend limits before Christmas.** The free plan sends at most 100 emails a day. If more than about 90 gifts are booked for Christmas Day, upgrade to Resend Pro ($20/month) for December, or some gifts will be delayed until the job runs again on 26 December.
+
+## The Dave Dispatch (monthly newsletter)
+
+Each issue is one file, `content/dispatch/YYYY-MM.mjs`. Copy last month's and change the words. `lib/dispatch-email.js` turns it into the "Tabloid" email: red masthead, lead story, the Dave stat, Dave of the Month, In brief, a members' board plug, blog links, and the yellow "forward this" strip.
+
+- `npm run dispatch -- 2027-01` previews the issue in your browser (`previews/`, not committed).
+- `npm run dispatch -- 2027-01 --draft` also saves it in Resend as a **draft** Broadcast to the "Society of Daves members" segment. Nothing is sent: open Resend → Broadcasts, check it, and press Send or schedule it.
+- `npm run dispatch -- --setup` creates that segment (already done) and prints `RESEND_SEGMENT_ID`.
+
+Members and gift recipients join the segment automatically when they're added to Resend. The email greets each reader by first name and has Resend's unsubscribe link in the footer.
+
+## The Dave Board (members' message board)
+
+`/board` is a members-only message board. Members sign in by typing their email and clicking the link they're sent (no passwords). It works for anyone with an active subscription or a gift membership that has started. Membership is re-checked daily, so someone who cancels loses access within a day.
+
+- Posts and comments live in Postgres (Neon, added through the Vercel Marketplace, which sets `DATABASE_URL`).
+- `npm run board:setup` creates the tables and, on an empty board, adds the Society's opening threads (posted as "The Society", never as made-up members). Safe to run again.
+- Environment variables: `BOARD_SECRET` (a long random string that signs sign-in links and cookies) and `BOARD_ADMIN_EMAILS` (comma-separated). Admins can sign in without a membership, delete anything, pin threads and post as "The Society".
+- Members can delete their own posts. Limits: 5 new threads and 30 replies an hour per member.
 
 ## Prices in pounds for UK visitors
 

@@ -1,0 +1,82 @@
+/* The Dave Board (members' message board). Builds on styles.css. */
+
+.board-body { background: var(--office); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.board { max-width: 820px; padding-bottom: 60px; }
+
+.board-signout { display: flex; align-items: center; gap: 12px; font-size: var(--step--1); flex-wrap: wrap; justify-content: flex-end; }
+.board-signout a { text-decoration: none; }
+.board-link { appearance: none; background: none; border: 0; padding: 0; font: inherit; font-size: var(--step--1); text-decoration: underline; cursor: pointer; color: var(--ink); }
+
+/* Banner: the newsletter's red masthead */
+.board-banner { background: var(--red); color: var(--paper); border: 3px solid var(--ink); box-shadow: 6px 6px 0 var(--ink); padding: 22px 24px 20px; margin: 8px 0 28px; }
+.board-banner h1 { font-size: var(--step-4); font-weight: 900; font-stretch: 85%; line-height: .92; letter-spacing: -.02em; text-transform: uppercase; margin: 0 0 10px; }
+.board-kicker { display: inline-block; background: var(--ink); color: var(--paper); font-weight: 800; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; padding: 3px 8px; margin: 0 0 12px; }
+.board-sub { margin: 0; padding-top: 10px; border-top: 2px solid var(--paper); font-weight: 700; }
+
+.board-card { background: var(--paper); border: 3px solid var(--ink); padding: 20px 22px; margin: 0 0 24px; }
+.board-card h2 { font-size: var(--step-1); font-weight: 900; margin: 0 0 8px; }
+.board-small { font-size: var(--step--1); color: var(--muted); margin-bottom: 0; }
+
+.board-flash { border: 3px solid var(--ink); padding: 12px 16px; margin: 0 0 24px; font-weight: 700; }
+.board-flash-ok { background: var(--highlight); }
+.board-flash-error { background: #FFF1F1; border-color: var(--red); }
+
+/* Forms */
+.board-form { display: grid; gap: 8px; }
+.board-form label { font-weight: 800; margin-top: 6px; }
+.board-form input:not([type=checkbox]), .board-form textarea {
+  font: inherit; font-size: var(--step-0); width: 100%; box-sizing: border-box;
+  border: 3px solid var(--ink); border-radius: 0; padding: 10px 12px; background: var(--paper);
+}
+.board-form textarea { resize: vertical; min-height: 110px; }
+.board-form input:focus-visible, .board-form textarea:focus-visible { outline: 3px solid var(--highlight); outline-offset: 0; box-shadow: 0 0 0 6px var(--ink); }
+.board-form .button { justify-self: start; margin-top: 8px; }
+.board-inline { grid-template-columns: 1fr auto; align-items: end; }
+.board-inline .button { margin-top: 0; }
+.button-small { font-size: var(--step-0); padding: 10px 20px 11px; box-shadow: 0 4px 0 var(--ink); }
+.board-admin-opts { display: flex; gap: 18px; flex-wrap: wrap; margin: 4px 0 0; font-size: var(--step--1); }
+.board-admin-opts label { font-weight: 400; margin: 0; }
+
+.board-new { padding: 14px 22px; }
+.board-new summary { list-style: none; cursor: pointer; }
+.board-new summary::-webkit-details-marker { display: none; }
+.board-new[open] summary { margin-bottom: 8px; }
+
+/* Thread list */
+.board-heading { display: inline-block; background: var(--ink); color: var(--paper); font-size: .85rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: 4px 10px; margin: 8px 0 12px; }
+.board-threads, .board-comments { list-style: none; margin: 0 0 24px; padding: 0; }
+.board-thread { display: flex; align-items: stretch; background: var(--paper); border: 3px solid var(--ink); margin: 0 0 -3px; }
+.board-thread-link { flex: 1; display: grid; gap: 4px; padding: 14px 18px; text-decoration: none; }
+.board-thread-link:hover .board-thread-title, .board-thread-link:focus-visible .board-thread-title { text-decoration: underline; }
+.board-thread-title { font-size: var(--step-1); font-weight: 800; line-height: 1.15; }
+.board-thread-meta, .board-meta { font-size: var(--step--1); color: var(--muted); margin: 0; }
+.board-thread-society { background: #FFFDF7; }
+.board-count { display: grid; place-content: center; text-align: center; min-width: 78px; border-left: 3px solid var(--ink); font-weight: 900; font-size: var(--step-2); line-height: 1; color: var(--red); }
+.board-count small { display: block; font-size: .7rem; font-weight: 700; color: var(--ink); text-transform: uppercase; letter-spacing: .05em; margin-top: 3px; }
+.board-pin { justify-self: start; background: var(--highlight); border: 2px solid var(--ink); font-size: .72rem; font-weight: 800; text-transform: uppercase; padding: 1px 6px; }
+.board-empty { background: var(--paper); border: 3px dashed var(--ink); padding: 24px; text-align: center; }
+
+.board-author { font-weight: 800; color: var(--ink); }
+.board-society { display: inline-block; background: var(--red); color: var(--paper); font-weight: 800; font-size: .75rem; text-transform: uppercase; letter-spacing: .05em; padding: 1px 7px; }
+
+/* A thread */
+.board-back { margin: 4px 0 18px; font-weight: 700; }
+.board-post { box-shadow: 6px 6px 0 var(--ink); }
+.board-post h1 { font-size: var(--step-3); font-weight: 900; font-stretch: 90%; line-height: 1.02; margin: 0 0 8px; }
+.board-post-society { border-top: 12px solid var(--red); }
+.board-text { margin-top: 12px; overflow-wrap: anywhere; }
+.board-text p { margin: 0 0 12px; max-width: var(--measure); }
+.board-text p:last-child { margin-bottom: 0; }
+.board-comment { background: var(--paper); border: 3px solid var(--ink); padding: 14px 18px; margin: 0 0 12px; }
+.board-comment-society { border-left: 10px solid var(--red); }
+.board-comment:target { outline: 4px solid var(--highlight); outline-offset: 2px; }
+.board-delete { margin-top: 10px; }
+
+.board-foot { font-size: var(--step--1); color: var(--muted); padding-bottom: 40px; }
+
+@media (max-width: 560px) {
+  .board-inline { grid-template-columns: 1fr; }
+  .board-count { min-width: 62px; }
+  .board-banner { box-shadow: 4px 4px 0 var(--ink); }
+}
