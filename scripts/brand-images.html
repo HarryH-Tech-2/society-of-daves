@@ -1,0 +1,60 @@
+<!doctype html>
+<!-- Source for the Stripe branding and checkout images in public/images/stripe/.
+     Regenerate with: bash scripts/brand-images.sh (needs the agent-browser CLI). -->
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: Archivo; font-weight: 800; src: url(../node_modules/@fontsource/archivo/files/archivo-latin-800-normal.woff); }
+@font-face { font-family: Archivo; font-weight: 900; src: url(../node_modules/@fontsource/archivo/files/archivo-latin-900-normal.woff); }
+@font-face { font-family: Marker; src: url(../node_modules/@fontsource/permanent-marker/files/permanent-marker-latin-400-normal.woff); }
+body { margin: 0; background: #ccc; font-family: Archivo, Arial, sans-serif; }
+.shot { position: relative; overflow: hidden; margin: 0; }
+body.one .shot:not(.on) { display: none !important; }
+
+/* The name badge, scalable with --s */
+.badge { --s: 1; width: calc(360px * var(--s)); background: #D9232D; border-radius: calc(26px * var(--s)); padding-bottom: calc(26px * var(--s)); box-shadow: 0 calc(10px * var(--s)) 0 rgba(0,0,0,.25); text-align: center; color: #fff; }
+.badge .hello { font-weight: 900; font-size: calc(78px * var(--s)); letter-spacing: calc(4px * var(--s)); line-height: 1; padding-top: calc(26px * var(--s)); }
+.badge .sub { font-weight: 800; font-size: calc(26px * var(--s)); margin: calc(4px * var(--s)) 0 calc(16px * var(--s)); }
+.badge .name { background: #fff; margin: 0 calc(18px * var(--s)); border-radius: calc(8px * var(--s)); color: #000; font-family: Marker, cursive; font-size: calc(104px * var(--s)); line-height: 1.25; padding: calc(8px * var(--s)) 0; }
+
+/* icon: 512 square */
+#icon { width: 512px; height: 512px; background: #D9232D; display: grid; place-items: center; }
+#icon .badge { background: #fff; color: #D9232D; box-shadow: none; }
+#icon .badge .name { background: #D9232D; color: #fff; }
+
+/* logo: wide wordmark */
+#logo { width: 1200px; height: 360px; background: #fff; display: flex; align-items: center; justify-content: center; gap: 40px; }
+#logo .word { font-weight: 900; font-size: 88px; letter-spacing: -2px; color: #000; }
+#logo .sticker { display: inline-block; font-family: Marker, cursive; font-weight: 400; font-size: 100px; line-height: 1.1; padding: 0 30px 6px; background: #fff; border: 8px solid #D9232D; border-top-width: 34px; border-radius: 24px; transform: rotate(-3deg); box-shadow: 0 10px 0 rgba(0,0,0,.18); }
+
+/* product images: 1000 square */
+.product { width: 1000px; height: 1000px; background: #EEF0F3; display: grid; place-items: center; }
+.product .badge { --s: 2; transform: rotate(-4deg); }
+.ribbon { position: absolute; background: #FFF04D; border: 8px solid #000; font-weight: 900; font-size: 64px; text-transform: uppercase; padding: 14px 34px; letter-spacing: 1px; }
+.tag-top { top: 70px; left: 50%; transform: translateX(-50%) rotate(3deg); white-space: nowrap; }
+.tag-bottom { bottom: 80px; left: 50%; transform: translateX(-50%) rotate(-2deg); white-space: nowrap; background: #000; color: #fff; border-color: #000; }
+</style></head>
+<body class="one">
+<script>addEventListener("DOMContentLoaded", () => document.getElementById(new URLSearchParams(location.search).get("id"))?.classList.add("on"));</script>
+
+<div class="shot" id="icon"><div class="badge" style="--s:1.2"><div class="hello">HELLO</div><div class="sub">my name is</div><div class="name">Dave</div></div></div>
+
+<div class="shot" id="logo"><span class="word">The Society of</span><span class="sticker">Daves</span></div>
+
+<div class="shot product" id="membership">
+  <div class="badge"><div class="hello">HELLO</div><div class="sub">my name is</div><div class="name">Dave</div></div>
+  <div class="ribbon tag-bottom">Monthly membership</div>
+</div>
+
+<div class="shot product" id="gift6">
+  <div class="ribbon tag-top">A gift for a Dave</div>
+  <div class="badge"><div class="hello">HELLO</div><div class="sub">my name is</div><div class="name">Dave</div></div>
+  <div class="ribbon tag-bottom">6 months</div>
+</div>
+
+<div class="shot product" id="gift12">
+  <div class="ribbon tag-top">A gift for a Dave</div>
+  <div class="badge"><div class="hello">HELLO</div><div class="sub">my name is</div><div class="name">Dave</div></div>
+  <div class="ribbon tag-bottom">12 months</div>
+</div>
+
+</body></html>
