@@ -5,6 +5,202 @@
 
 export const posts = [
   {
+    slug: 'happy-birthday-dave',
+    cta: 'gift', // readers are mostly friends and family looking for words, not Daves
+    title: 'Happy birthday, Dave: 40 birthday messages and wishes for a Dave or David',
+    description: 'Funny, short and heartfelt happy birthday messages for anyone called Dave or David: for a card, a text, Dad, a partner or the office. Plus a last-minute gift.',
+    date: '2026-12-07',
+    dek: 'You\'ve got the card. You\'ve got the pen. You\'ve written "Happy birthday, Dave" and now you\'re stuck. We can help.',
+    takeaways: [
+      'For a card, keep it short: "Happy birthday to the one and only Dave (allegedly)" or "Many happy returns, Dave."',
+      'For a laugh, play on how common the name is: "Of all the Daves in the world, I\'m glad I got you."',
+      'For a partner: David means "beloved", so "David means beloved, and it\'s never been more accurate" works for any David or Dave.',
+      'In Welsh, happy birthday is "Penblwydd hapus", so a Welsh Dave gets "Penblwydd hapus, Dai!"',
+      'Forgot the present? A Society of Daves gift membership arrives by email on the day you choose, from $6.',
+    ],
+    body: `
+<p><strong>The best happy birthday message for a Dave plays on the name.</strong> Dave is one of the most common names in the English-speaking world (about 13.4 million people are called David, see <a href="/blog/how-popular-is-the-name-david/">how many Davids there are</a>), so most Daves have heard every joke about it and still enjoy a good one. Below are 40 birthday messages for a Dave or David, sorted by who you're writing to. Copy one, change it, or use it as a starting point.</p>
+<p class="gift-nudge"><strong>Card sorted, present not?</strong> A <a href="/gift">Society of Daves gift membership</a> arrives by email on their birthday, or straight away if it's today. From $6, one payment, nothing renews.</p>
+
+<h2 id="funny">Funny happy birthday messages for Dave</h2>
+<ol>
+  <li>Happy birthday, Dave. Tens of thousands of other Davids share your birthday, but you're our favourite.</li>
+  <li>Another year older, and still the best Dave I know. Admittedly, I know nine.</li>
+  <li>Happy birthday to a man who has never once had to spell his name over the phone.</li>
+  <li>You're not getting older, Dave. You're becoming a vintage Dave.</li>
+  <li>Happy birthday, Dave. Your name peaked in 1960. You're still going strong.</li>
+  <li>Of all the Daves in the world, I'm glad I got you.</li>
+  <li>Happy birthday! I'd have got you a personalised mug, but you've already got eleven.</li>
+  <li>Congratulations on another lap of the sun, Dave. Same name, new number.</li>
+  <li>Happy birthday, Dave. Age is just a number. Dave is a lifestyle.</li>
+  <li>Today is officially Dave Day. In this house, anyway.</li>
+</ol>
+
+<h2 id="short">Short birthday messages for a Dave's card</h2>
+<p>For when the card is small, or you've used most of it on the drawing.</p>
+<ol start="11">
+  <li>Happy birthday, Dave!</li>
+  <li>Happy birthday to the one and only Dave (allegedly).</li>
+  <li>Have a brilliant birthday, Dave. You deserve it.</li>
+  <li>Cheers to you, Dave. Here's to another great year.</li>
+  <li>Happy Dave Day!</li>
+  <li>Many happy returns, Dave.</li>
+  <li>Here's to you, Dave, and the next lap.</li>
+  <li>To the best Dave in the business: happy birthday.</li>
+</ol>
+
+<h2>Birthday messages for a friend called Dave</h2>
+<ol start="19">
+  <li>Happy birthday, mate. There are millions of Daves, and you're still the one I'd call at 2am.</li>
+  <li>Happy birthday, Dave. Thanks for another year of bad advice and good company.</li>
+  <li>Happy birthday to my favourite Dave. Don't tell the others.</li>
+  <li>Another year of being a top Dave. Proud of you, mate.</li>
+  <li>Happy birthday! Let's celebrate like it's 1955, the busiest year in history for baby Davids.</li>
+</ol>
+
+<h2>Birthday messages for Dad or Grandad Dave</h2>
+<ol start="24">
+  <li>Happy birthday, Dad. You'll always be the original Dave.</li>
+  <li>To the Dave who taught me everything, including how to blame the other Dave: happy birthday.</li>
+  <li>Happy birthday, Grandad. They don't make Daves like you any more. They do make Daves, just not as good.</li>
+  <li>Happy birthday, Dad. Thanks for the lifts, the loans and the terrible jokes.</li>
+  <li>Happy birthday to the head of the household and Chief Dave.</li>
+</ol>
+
+<h2>Birthday messages for a Dave at work</h2>
+<ol start="29">
+  <li>Happy birthday, Dave, from all of us. Yes, even Other Dave.</li>
+  <li>Happy birthday to the Dave who actually replies to emails.</li>
+  <li>Happy birthday to our favourite Dave in the office. We checked, and it's you.</li>
+  <li>Happy birthday, Dave. There's a cake in the kitchen with your name on it. Literally.</li>
+  <li>Happy birthday! Today's meetings have been cancelled. (They haven't, but enjoy the thought.)</li>
+</ol>
+
+<h2>Birthday messages for a husband or partner called Dave</h2>
+<ol start="34">
+  <li>Happy birthday to my Dave. Of all the Daves in the world, you're the one I chose.</li>
+  <li>Happy birthday, love. My favourite person and my favourite Dave.</li>
+  <li>David means "beloved". It's never been more accurate. Happy birthday.</li>
+  <li>Happy birthday, Dave. Here's to another year of you being you.</li>
+</ol>
+
+<h2>Birthday messages for a David, a Davey or a Dai</h2>
+<p>Not every David answers to Dave. Our guide to <a href="/blog/nicknames-for-david/">nicknames for David</a> has the full list.</p>
+<ol start="38">
+  <li>Happy birthday, David. All five letters, as requested.</li>
+  <li>Penblwydd hapus, Dai! (That's happy birthday in Welsh, for a Welsh David.)</li>
+  <li>Happy birthday, Davey. Still the best version of the name.</li>
+</ol>
+
+<h2>How to sing happy birthday to Dave</h2>
+<p>Good news: "Dave" fits the tune perfectly. "Happy birthday, dear Da-ave" stretches over the two notes as well as any name ever has. "David" fits too, one syllable per note. If you want to make it a proper Dave occasion, get everyone to sing the last line as "Happy birthday, all Daves", and see how many people in the room join in.</p>
+
+<h2>Famous Daves who celebrate a birthday</h2>
+<p>If your Dave shares a birthday month with a famous one, put it in the card. A few to check against (see our full list of <a href="/blog/famous-daves/">famous Daves</a>):</p>
+<ul>
+  <li><strong>David Bowie:</strong> 8 January</li>
+  <li><strong>Dave Grohl:</strong> 14 January</li>
+  <li><strong>David Beckham:</strong> 2 May</li>
+  <li><strong>David Attenborough:</strong> 8 May</li>
+</ul>
+
+<h2>A birthday present to go with the message</h2>
+<p>A message is good. A message with a present is better. A <a href="/gift">Society of Daves gift membership</a> makes them a member for 6 or 12 months: they get The Dave Dispatch, our monthly newsletter about the name, and a place among their fellow Daves. You choose the date, so it can land on their birthday morning, or straight away if the birthday is today and you've only just remembered. For more ideas, see our <a href="/blog/gifts-for-daves/">gift guide for Daves</a>, and if your card needs a joke, try our <a href="/blog/dave-jokes/">Dave jokes</a>.</p>
+`,
+    faqs: [
+      { q: 'What do you write in a birthday card for Dave?', a: 'Keep it short and play on the name: "Happy birthday to the one and only Dave (allegedly)", "Many happy returns, Dave" or "Of all the Daves in the world, I\'m glad I got you."' },
+      { q: 'What is a funny happy birthday message for Dave?', a: 'Try "Another year older, and still the best Dave I know. Admittedly, I know nine", or "You\'re not getting older, Dave. You\'re becoming a vintage Dave."' },
+      { q: 'What is a romantic birthday message for a Dave or David?', a: 'David means "beloved", so "David means beloved. It\'s never been more accurate. Happy birthday" works for any David or Dave.' },
+      { q: 'How do you say happy birthday Dave in Welsh?', a: '"Penblwydd hapus, Dai." Penblwydd hapus means happy birthday, and Dai is the traditional Welsh nickname for David.' },
+      { q: 'What is a good last-minute birthday gift for a Dave?', a: 'A <a href="/gift">Society of Daves gift membership</a> is delivered by email, straight away or on the date you choose. It costs $6 for 6 months or $12 for a year, paid once.' },
+    ],
+    sources: [
+      ['David Bowie, Wikipedia', 'https://en.wikipedia.org/wiki/David_Bowie'],
+      ['Dave Grohl, Wikipedia', 'https://en.wikipedia.org/wiki/Dave_Grohl'],
+      ['David Beckham, Wikipedia', 'https://en.wikipedia.org/wiki/David_Beckham'],
+      ['David Attenborough, Wikipedia', 'https://en.wikipedia.org/wiki/David_Attenborough'],
+    ],
+  },
+  {
+    slug: 'dave-jokes',
+    title: 'Dave jokes: 30 jokes and puns about the name Dave',
+    description: 'The best jokes and puns about the name Dave: one-liners, office jokes, knock-knock jokes and lines for a card or a best man\'s speech. All clean, all Dave.',
+    date: '2026-12-07',
+    listSchema: true,
+    dek: 'Every Dave has heard "Which Dave?" a thousand times. Here are 30 jokes they might not have heard yet.',
+    takeaways: [
+      'Best one-liner: "What\'s the difference between a David and a Dave? About three pints."',
+      'Best pun: "Dave-ja vu: the feeling you\'ve met this Dave before. You have. It\'s a different Dave."',
+      'Best knock-knock joke: "Knock knock. Who\'s there? Dave. Dave who? There are 13 million of us, you\'ll have to be more specific."',
+      'Most Dave jokes are about how common the name is. That\'s fair: David was the most popular boys\' name in the US in 1960.',
+    ],
+    body: `
+<p><strong>Most jokes about the name Dave are about how many Daves there are.</strong> With about 13.4 million Davids in the world (<a href="/blog/how-popular-is-the-name-david/">we counted</a>), every Dave has stood in a room where someone shouted "Dave!" and half the room turned round. These 30 Dave jokes and puns are clean enough for a birthday card, a work leaving card or a best man's speech.</p>
+
+<h2>Dave one-liners</h2>
+<ol>
+  <li><strong>What did one Dave say to the other Dave?</strong> "Nice name."</li>
+  <li><strong>What's the difference between a David and a Dave?</strong> About three pints.</li>
+  <li><strong>How many Daves does it take to change a light bulb?</strong> One. But if you ask for help, three will answer.</li>
+  <li><strong>How do you find Dave at a party?</strong> Shout "Dave". Then pick one.</li>
+  <li><strong>Why don't Daves ever get lost?</strong> Wherever they go, there's already a Dave there to ask.</li>
+  <li><strong>Why did Michelangelo carve a David and not a Dave?</strong> Dave wouldn't stand still for three years.</li>
+  <li><strong>What's every Dave's favourite underdog story?</strong> David and Goliath. Goliath never stood a chance. He wasn't called Dave.</li>
+  <li><strong>What do you call a Dave in Wales?</strong> Dai. In Italy? Davide. In your office? Probably Other Dave.</li>
+  <li><strong>Why did David shorten his name to Dave?</strong> To save time. He now spends it explaining he's not the other Dave.</li>
+  <li><strong>What do you call a room full of Daves?</strong> A 1960s school register.</li>
+</ol>
+
+<h2>Dave puns</h2>
+<ol start="11">
+  <li><strong>Dave-ja vu:</strong> the feeling you've met this Dave before. You have. It's a different Dave.</li>
+  <li><strong>Daveloper:</strong> a Dave who writes software. Every tech team has at least one.</li>
+  <li><strong>Daventure:</strong> any trip with a Dave that goes slightly wrong in a fun way.</li>
+  <li><strong>Dave the date:</strong> the invitation to a Dave's wedding.</li>
+  <li><strong>Brave Dave:</strong> the Dave who goes first at karaoke.</li>
+  <li><strong>In Dave we trust:</strong> the official motto of every pub quiz team with a Dave in it.</li>
+  <li><strong>Keep calm and call Dave:</strong> advice for any problem involving a ladder, a van or a spare key.</li>
+  <li><strong>Daves of our lives:</strong> the long-running drama of an office with four Daves in it.</li>
+</ol>
+
+<h2>Office jokes about Dave</h2>
+<ol start="19">
+  <li><strong>"Can you ask Dave?" "Which Dave?" "Yes."</strong> A complete conversation in most offices.</li>
+  <li><strong>Every office has a Dave.</strong> Good offices have two, so each can blame the other.</li>
+  <li><strong>The meeting has been moved.</strong> Dave knows. Not that Dave.</li>
+  <li><strong>New starter's first question:</strong> "Is that Dave or Other Dave?" Second question: "Where are the mugs?" The answer to both is "it depends".</li>
+</ol>
+
+<h2>Dave knock-knock jokes</h2>
+<ol start="23">
+  <li><strong>Knock knock. Who's there? Dave. Dave who?</strong> There are 13 million of us. You'll have to be more specific.</li>
+  <li><strong>Knock knock. Who's there? Dai. Dai who?</strong> Dai-ing to come in, it's raining.</li>
+  <li><strong>Knock knock. Who's there? Davide. Davide who?</strong> Davide the pizza, there's enough for everyone.</li>
+  <li><strong>Knock knock. Who's there? Other Dave.</strong> We know. We heard the first one.</li>
+</ol>
+
+<h2>Dave jokes for a card or a speech</h2>
+<p>Lines that work in a birthday card, a leaving card or a best man's speech. For more card ideas, see our <a href="/blog/happy-birthday-dave/">happy birthday messages for Dave</a>.</p>
+<ol start="27">
+  <li><strong>"I've known Dave for twenty years.</strong> Well, I've known lots of Daves. This is the best one."</li>
+  <li><strong>"Dave was named after his grandfather, his uncle</strong> and, as far as I can tell, half his school year."</li>
+  <li><strong>"They say you can't choose your family.</strong> But if you could, you'd still end up with at least one Dave."</li>
+  <li><strong>"David means beloved.</strong> Dave means beloved, but can also fix your car."</li>
+</ol>
+
+<h2>Why are there so many Dave jokes?</h2>
+<p>Because there are so many Daves. David was the most popular name for baby boys in the US in 1960, and about 770,000 were born there in the 1950s alone, so anyone who went to school in the 60s or 70s probably had more than one in their class. The name means "beloved" (see <a href="/blog/what-does-the-name-dave-mean/">what the name Dave means</a>), and most Daves take the jokes in that spirit. It's also why the Society's bylaws include the "Other Dave" rule.</p>
+<p>Know a Dave who'd enjoy these? A <a href="/gift">Society of Daves gift membership</a> gets them a monthly newsletter full of this sort of thing, from $6.</p>
+`,
+    faqs: [
+      { q: 'What is a good joke about the name Dave?', a: '"What\'s the difference between a David and a Dave? About three pints." Or: "How many Daves does it take to change a light bulb? One. But if you ask for help, three will answer."' },
+      { q: 'What are some puns on the name Dave?', a: 'Dave-ja vu (meeting a Dave you think you know, but it\'s a different Dave), Daveloper (a Dave who writes software), Daventure, Dave the date and In Dave we trust.' },
+      { q: 'What is a Dave knock-knock joke?', a: '"Knock knock. Who\'s there? Dave. Dave who? There are 13 million of us. You\'ll have to be more specific."' },
+      { q: 'Why are there so many jokes about Daves?', a: 'Because the name is so common. About 13.4 million people worldwide are called David, and it was the most popular boys\' name in the US in 1960, so most people know more than one Dave.' },
+    ],
+    sources: [],
+  },
+  {
     slug: 'is-david-martinez-a-netrunner-cyberpunk-edgerunners',
     cta: 'gift', // readers are mostly fans and gift-buyers, not Daves
     title: 'Is David Martinez a netrunner? Cyberpunk: Edgerunners explained',
@@ -301,7 +497,7 @@ export const posts = [
 </table>
 
 <h2>When to give a Dave a present</h2>
-<p>Birthdays and the holidays, obviously. But a Dave also has a bonus date most people forget: <strong>St David's Day, 1 March</strong> (<a href="/blog/st-davids-day/">here's what it is</a>). A small gift on 1 March, such as daffodils or Welsh cakes, shows you know something about their name that they might not know themselves. A Society gift membership can be scheduled for that date too.</p>
+<p>Birthdays and the holidays, obviously (for the card, we have <a href="/blog/happy-birthday-dave/">40 happy birthday messages for Dave</a>). But a Dave also has a bonus date most people forget: <strong>St David's Day, 1 March</strong> (<a href="/blog/st-davids-day/">here's what it is</a>). A small gift on 1 March, such as daffodils or Welsh cakes, shows you know something about their name that they might not know themselves. A Society gift membership can be scheduled for that date too.</p>
 `,
     faqs: [
       { q: 'What is a good gift for someone called Dave?', a: 'Gifts that play on the name\'s history work best: a David Bowie or Foo Fighters record, a David Attenborough box set, a small replica of Michelangelo\'s David, daffodil bulbs for St David\'s Day, or a framed print explaining that David means "beloved".' },

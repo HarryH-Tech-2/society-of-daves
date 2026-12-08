@@ -28,6 +28,8 @@ render famous-daves                  "Famous Daves: the most notable people call
 render david-in-other-languages      "David in Welsh is Dafydd: David in other languages"  "HELLO"    "Dafydd"      languages
 render st-davids-day                 "St David's Day 2027: Monday 1 March"                 "HELLO"    "Dewi"        wales
 render nicknames-for-david           "Nicknames for David: Dave, Davy, Dai and the rest"   "HELLO"    "Davo"        nicknames
+render happy-birthday-dave          "Happy birthday, Dave: 40 birthday messages"         "PARTY!"   "Dave"        gift
+render dave-jokes                   "Dave jokes: 30 jokes and puns about the name Dave"  "HELLO"    "Ha ha"       classic
 render gift                          "Give a Dave a year of being a Dave"                   "HO HO HO" "Dave"        gift
 
 agent-browser close >/dev/null || true

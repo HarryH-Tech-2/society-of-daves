@@ -149,13 +149,13 @@ ${body}
         ${faqList(post.faqs)}
       </section>
 
-      <section class="sources" aria-labelledby="sources-title">
+      ${post.sources.length ? `<section class="sources" aria-labelledby="sources-title">
         <h2 id="sources-title">Sources</h2>
         <ul>
 ${post.sources.map(([name, url]) => `          <li><a href="${esc(url)}" rel="noopener">${esc(name)}</a></li>`).join('\n')}
         </ul>
         <p>Spotted a mistake? Email <a href="mailto:${SITE.email}">${SITE.email}</a> and we'll fix it.</p>
-      </section>
+      </section>` : ''}
     </article>
 
     <div class="wrap">${post.cta === 'gift' ? giftCta() : joinCta()}</div>

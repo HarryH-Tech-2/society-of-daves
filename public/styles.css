@@ -208,6 +208,16 @@ a:hover { color: var(--red-deep); }
 /* ---------- Hero ---------- */
 
 .hero-band { position: relative; overflow: hidden; isolation: isolate; }
+/* Fade the wall of Daves in under the masthead, so it doesn't start with a hard edge */
+.hero-band::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: clamp(70px, 9vw, 130px);
+  z-index: -1;
+  background: linear-gradient(180deg, var(--office) 0%, rgba(238, 240, 243, 0) 100%);
+  pointer-events: none;
+}
 
 .hero {
   display: grid;
