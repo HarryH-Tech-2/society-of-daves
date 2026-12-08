@@ -80,3 +80,34 @@
   .board-count { min-width: 62px; }
   .board-banner { box-shadow: 4px 4px 0 var(--ink); }
 }
+
+/* Signed out: the board sits greyed out behind the sign-in box. */
+.board-locked { position: relative; }
+.board-backdrop {
+  filter: grayscale(1) blur(2px);
+  opacity: .45;
+  pointer-events: none;
+  user-select: none;
+  max-height: 760px;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent 100%);
+          mask-image: linear-gradient(180deg, #000 55%, transparent 100%);
+}
+.board-redacted { display: block; height: 1.1em; margin: 4px 0 6px; background: var(--ink); opacity: .55; border-radius: 3px; }
+.board-gate {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 0;
+}
+.board-gate > * { width: 100%; max-width: 480px; }
+.board-gate .board-signin { box-shadow: 8px 8px 0 var(--ink); }
+.board-locked-empty .board-gate { position: static; padding: 0; }
+.board-locked-empty .board-gate > * { max-width: none; }
+@media (max-width: 560px) {
+  .board-gate { padding: 170px 12px 0; }
+  .board-backdrop { max-height: 900px; }
+  .board-gate .board-signin { box-shadow: 5px 5px 0 var(--ink); }
+}

@@ -61,10 +61,17 @@ test('tokens: a sign-in link cannot be used as a session, and tampering or expir
 
 test('signed-out visitors see the sign-in form, not the threads', async () => {
   const store = memoryStore();
-  await store.createPost({ title: 'Secret Dave business', body: 'x', isSociety: true });
+  await store.createPost({ title: 'Secret Dave business', body: 'Society body text', isSociety: true });
+  await store.createPost({ title: 'A member thread title', body: 'Member body text', authorEmail: MEMBER, isSociety: false });
+  await store.createPost({ title: 'Welcome to the Dave Board', body: 'Welcome body text', isSociety: true, pinned: true });
   const html = await (await handleBoard(get('/api/board'), env, store)).text();
   assert.match(html, /Email me a link/);
+  assert.match(html, /board-backdrop/);
+  assert.match(html, /Welcome to the Dave Board/); // opening threads are public
   assert.doesNotMatch(html, /Secret Dave business/);
+  assert.doesNotMatch(html, /A member thread title/);
+  assert.doesNotMatch(html, /body text/);
+  assert.doesNotMatch(html, new RegExp(MEMBER));
 });
 
 test('a member who asks to sign in is emailed a link; a non-member gets the same reply and no email', async () => {
