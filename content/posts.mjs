@@ -188,8 +188,11 @@ export const posts = [
   {
     slug: 'gifts-for-daves',
     cta: 'gift', // readers are mostly fans and gift-buyers, not Daves
-    title: 'Gifts for Dave: 30 gift ideas for anyone called Dave or David',
-    description: 'The best gifts for someone called Dave or David: personalised, funny and last-minute ideas, sorted by type of Dave and by budget, from a $6 gift membership to a trip to Florence.',
+    // Christmas wording for December. In early January, switch back to:
+    //   title: 'Gifts for Dave: 30 gift ideas for anyone called Dave or David',
+    //   description: 'The best gifts for someone called Dave or David: personalised, funny and last-minute ideas, sorted by type of Dave and by budget, from a $6 gift membership to a trip to Florence.',
+    title: 'Gifts for Dave: 30 Christmas gift ideas for a Dave or David',
+    description: 'Christmas gifts for anyone called Dave or David: personalised, funny and last-minute ideas by budget, from a $6 gift membership to a trip to Florence.',
     date: '2026-10-26',
     updated: '2026-12-07',
     listSchema: true,
