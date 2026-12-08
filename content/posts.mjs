@@ -189,10 +189,10 @@ export const posts = [
     slug: 'gifts-for-daves',
     cta: 'gift', // readers are mostly fans and gift-buyers, not Daves
     // Christmas wording for December. In early January, switch back to:
-    //   title: 'Gifts for Dave: 30 gift ideas for anyone called Dave or David',
+    //   title: 'Gifts for Dave: 35 gift ideas for anyone called Dave or David',
     //   description: 'The best gifts for someone called Dave or David: personalised, funny and last-minute ideas, sorted by type of Dave and by budget, from a $6 gift membership to a trip to Florence.',
-    title: 'Gifts for Dave: 30 Christmas gift ideas for a Dave or David',
-    description: 'Christmas gifts for anyone called Dave or David: personalised, funny and last-minute ideas by budget, from a $6 gift membership to a trip to Florence.',
+    title: 'Gifts for Dave: 35 Christmas gift ideas for a Dave or David',
+    description: 'Christmas gifts for anyone called Dave or David: funny, personalised and last-minute ideas by budget, from a $6 gift membership to a trip to Florence.',
     date: '2026-10-26',
     updated: '2026-12-07',
     listSchema: true,
@@ -200,12 +200,12 @@ export const posts = [
     takeaways: [
       'The best gift for someone called Dave plays on what the name is famous for: a David Bowie record, a David Attenborough box set, a small Michelangelo\'s David, or a print explaining that David means "beloved".',
       'Under $10: name badges, daffodil bulbs, a Society of Daves gift membership ($6). $10 to $50: vinyl, a box set, a personalised mug. Bigger: a trip to Florence or St Davids in Wales.',
-      'Funny gifts for Dave: a "World\'s Okayest Dave" T-shirt, a Dave rubber stamp, or an "Other Dave" desk sign for the office.',
+      'Funny gifts for Dave: a "World\'s Okayest Dave" T-shirt, a "Dave parking only" sign, socks printed with their face, or a Dave of the Month trophy for the office.',
       'Last-minute gifts that arrive instantly: a Society of Daves gift membership by email, a record-shop e-gift card, or a playlist of famous Daves.',
       'Good dates for a Dave gift: their birthday, Christmas (Friday 25 December 2026) and St David\'s Day (Monday 1 March 2027).',
     ],
     body: `
-<p><strong>The best gift for someone called Dave is one that plays on the name itself.</strong> David comes with a lot of famous company (Bowie, Attenborough, Beckham, Michelangelo's statue, the patron saint of Wales) and almost all of it can be turned into a present. Buying for a Dave is harder than it looks, because the obvious ideas have been done to them several times: the mug, the keyring, the joke card that says "Dave" on it. Here are 30 better ideas, sorted by the kind of Dave you're buying for, then by budget. Everything here works for a David, a Davey or a Dai too. Short on time? Jump to <a href="#last-minute">last-minute gifts for Dave</a>.</p>
+<p><strong>The best gift for someone called Dave is one that plays on the name itself.</strong> David comes with a lot of famous company (Bowie, Attenborough, Beckham, Michelangelo's statue, the patron saint of Wales) and almost all of it can be turned into a present. Buying for a Dave is harder than it looks, because the obvious ideas have been done to them several times: the mug, the keyring, the joke card that says "Dave" on it. Here are 35 better ideas, sorted by the kind of Dave you're buying for, then by budget. Everything here works for a David, a Davey or a Dai too. Want a laugh? Jump to <a href="#funny">funny gifts for Dave</a>. Short on time? Jump to <a href="#last-minute">last-minute gifts for Dave</a>.</p>
 <p class="gift-nudge"><strong>Left it late? It's not too late.</strong> A <a href="/gift">Society of Daves gift membership</a> arrives by email, so you can order right up to Christmas Day: we send it on Christmas morning, or straight away if you'd rather. From $6, one payment, nothing renews.</p>
 
 <h2>Personalised gifts for any Dave</h2>
@@ -218,10 +218,23 @@ export const posts = [
   <li><strong>A monogrammed D.</strong> Wallets, leather notebooks, cufflinks and tote bags with a single "D" are easy to find and quietly classy. And a single letter can't be misspelt.</li>
 </ol>
 
+<h2 id="funny">Fun and funny gifts for Dave</h2>
+<p>For the Dave who has a sense of humour about being one of millions. These are cheap, quick to get hold of, and guaranteed to be opened in front of other people.</p>
+<ol start="6">
+  <li><strong>A "World's Okayest Dave" T-shirt.</strong> Print-on-demand shops will make one in minutes. It's honest, and it lowers expectations at family gatherings.</li>
+  <li><strong>A rubber stamp that says "DAVE".</strong> For signing birthday cards, approving documents and marking territory in the office fridge.</li>
+  <li><strong>A doormat that says "Dave lives here".</strong> So visitors know they've found the right Dave, which in some streets is genuinely useful.</li>
+  <li><strong>A "Dave parking only" sign.</strong> The classic novelty parking sign, with one change. It works on a garage, a shed or the best chair in the house.</li>
+  <li><strong>Socks printed with their own face.</strong> Print-on-demand shops will put any photo on a pair of socks. Add "DAVE" underneath in case anyone is unsure.</li>
+  <li><strong>A framed Certificate of Daveness.</strong> Print an official-looking certificate confirming that they are, and always have been, Dave. Put a gold sticker on it. Frame it.</li>
+  <li><strong>A Dave of the Month trophy.</strong> A cheap trophy, engraved "Dave of the Month". In an office with more than one Dave, it can be passed around and fought over.</li>
+  <li><strong>A cake that just says "DAVE".</strong> No "Happy birthday", no message. Just the name, in large letters. It's somehow funnier than anything you could add.</li>
+</ol>
+
 <h2>Gifts for the music Dave</h2>
 <p>A remarkable number of great musicians are called Dave (see our full list of <a href="/blog/famous-daves/">famous Daves</a>), which makes this the easiest section of the guide.</p>
 <!-- figure:turntable -->
-<ol start="6">
+<ol start="14">
   <li><strong>A David Bowie record on vinyl.</strong> <a href="https://en.wikipedia.org/wiki/Hunky_Dory"><i>Hunky Dory</i></a> (1971) and <i>The Rise and Fall of Ziggy Stardust and the Spiders from Mars</i> (1972) are the classic starting points.</li>
   <li><strong>The first Foo Fighters album.</strong> Dave Grohl <a href="https://en.wikipedia.org/wiki/Foo_Fighters_(album)">recorded it in about a week in 1994</a>, singing and playing almost every instrument himself. A one-Dave band deserves a place in any Dave's collection.</li>
   <li><strong>Dave Brubeck's <a href="https://en.wikipedia.org/wiki/Time_Out_(Dave_Brubeck_Quartet_album)"><i>Time Out</i></a>.</strong> The 1959 jazz album with "Take Five" on it. It's one of the best-selling jazz records ever made, and it's ideal for a Dave who likes things calm.</li>
@@ -230,14 +243,14 @@ export const posts = [
 </ol>
 
 <h2>Gifts for the nature Dave</h2>
-<ol start="11">
+<ol start="19">
   <li><strong>A David Attenborough box set.</strong> <i>Planet Earth</i>, <i>Blue Planet</i> or <i>Life on Earth</i>. <a href="https://en.wikipedia.org/wiki/David_Attenborough">He started presenting <i>Zoo Quest</i> in 1954</a>, so there's no shortage of material.</li>
   <li><strong>Binoculars and a bird book.</strong> Then they can narrate their own garden, in a hushed voice.</li>
   <li><strong>A bird feeder.</strong> This is the budget version of the above.</li>
 </ol>
 
 <h2>Gifts for the culture Dave</h2>
-<ol start="14">
+<ol start="22">
   <li><strong>A replica of Michelangelo's David.</strong> Small busts and full-figure replicas are widely available. The original is 5.17 metres tall, so we recommend the smaller version.</li>
   <li><strong>A David magnetic dress-up set.</strong> A magnetic Michelangelo's David with a wardrobe of clothes for the fridge. It's silly, and it has been a museum-shop staple for years.</li>
   <li><strong>A trip to Florence.</strong> The statue lives in the <a href="https://www.galleriaaccademiafirenze.it/en/">Galleria dell'Accademia</a>. Book tickets in advance, because everyone wants to meet this Dave.</li>
@@ -246,7 +259,7 @@ export const posts = [
 
 <h2>Gifts for the Welsh (or Welsh-curious) Dave</h2>
 <p>Saint David is the patron saint of Wales, which gives every Dave a reason to celebrate on 1 March. Our <a href="/blog/st-davids-day/">guide to St David's Day</a> has the full story.</p>
-<ol start="18">
+<ol start="26">
   <li><strong>Daffodil bulbs.</strong> The daffodil is a symbol of Wales and of St David's Day. Plant the bulbs in autumn and they'll flower around 1 March, so the gift arrives on time.</li>
   <li><strong><a href="https://en.wikipedia.org/wiki/Welsh_cake">Welsh cakes</a>.</strong> These griddle-cooked cakes are eaten all year, and especially on St David's Day. Bake some, or buy a tin.</li>
   <li><strong>A weekend in St Davids, Pembrokeshire.</strong> It's the UK's smallest city, home to <a href="https://www.stdavidscathedral.org.uk/">St Davids Cathedral</a>, and almost certainly the most on-brand short break a Dave can take.</li>
@@ -254,29 +267,21 @@ export const posts = [
 <!-- figure:welshCakes -->
 
 <h2>Gifts for the sporty Dave</h2>
-<ol start="21">
+<ol start="29">
   <li><strong>A custom football shirt</strong> with "DAVE" and their favourite number on the back. For bonus points, make it number 7 in honour of David Beckham.</li>
   <li><strong>A free-kick practice net.</strong> To bend it like Beckham, they'll need somewhere to practise.</li>
 </ol>
 
 <h2>Gifts for the Dave who has everything</h2>
-<ol start="23">
+<ol start="31">
   <li><strong>A star, a brick or a bench named "Dave".</strong> Many charities and parks offer a memorial or sponsorship plaque. A bench that just says "Dave" will confuse passers-by for decades.</li>
   <li><strong>A copy of the film <a href="https://en.wikipedia.org/wiki/Dave_(film)"><i>Dave</i></a> (1993).</strong> Kevin Kline plays an ordinary man who is asked to stand in for the US President, because he looks exactly like him. It's a feel-good film about the hidden potential of every Dave.</li>
   <li><strong>A Society of Daves gift membership.</strong> Six months for $6 or a year for $12, paid once. We email it to them on Christmas morning with your message, then they get The Dave Dispatch, a monthly newsletter about their own name. Nothing renews, and they never need to cancel. <a href="/gift">Give a gift membership</a>.</li>
 </ol>
 
-<h2>Funny gifts for Dave</h2>
-<p>For the Dave who has a sense of humour about being one of millions.</p>
-<ol start="26">
-  <li><strong>A "World's Okayest Dave" T-shirt.</strong> Print-on-demand shops will make one in minutes. It's honest, and it lowers expectations at family gatherings.</li>
-  <li><strong>A rubber stamp that says "DAVE".</strong> For signing birthday cards, approving documents and marking territory in the office fridge.</li>
-  <li><strong>A doormat that says "Dave lives here".</strong> So visitors know they've found the right Dave, which in some streets is genuinely useful.</li>
-</ol>
-
 <h2 id="last-minute">Last-minute gifts for Dave</h2>
 <p>Forgot? These arrive the same day, by email or by link, so nobody needs to know.</p>
-<ol start="29">
+<ol start="34">
   <li><strong>A record-shop e-gift card, labelled "The Dave Record Fund".</strong> Pair it with a list of the Bowie, Grohl and Brubeck albums from the music section above.</li>
   <li><strong>A playlist of famous Daves.</strong> Bowie, Dave Grohl, Dave Brubeck, David Byrne, David Gilmour and Dave Matthews, shared as a link with a short note. It's free and it takes ten minutes. If you want something to arrive in their inbox too, a <a href="/gift">Society gift membership</a> can be sent "straight away" as well as on Christmas morning.</li>
 </ol>
@@ -289,8 +294,8 @@ export const posts = [
   <thead><tr><th scope="col">Budget</th><th scope="col">Ideas</th></tr></thead>
   <tbody>
     <tr><td>Free</td><td>A famous-Daves playlist, a handwritten "Certificate of Daveness"</td></tr>
-    <tr><td>Under $10</td><td>Name badges, daffodil bulbs, a printed "Other Dave" desk sign, a bird feeder, a <a href="/gift">6-month Society gift membership</a> ($6)</td></tr>
-    <tr><td>$10 to $50</td><td>Personalised mug, framed name print, a vinyl record, a documentary box set, a magnetic David, a "World's Okayest Dave" T-shirt, a <a href="/gift">12-month gift membership</a> ($12)</td></tr>
+    <tr><td>Under $10</td><td>Name badges, daffodil bulbs, a printed "Other Dave" desk sign, a "Dave parking only" sign, a bird feeder, a <a href="/gift">6-month Society gift membership</a> ($6)</td></tr>
+    <tr><td>$10 to $50</td><td>Personalised mug, framed name print, a vinyl record, a documentary box set, a magnetic David, a "World's Okayest Dave" T-shirt, face socks, a Dave of the Month trophy, a <a href="/gift">12-month gift membership</a> ($12)</td></tr>
     <tr><td>$50 and up</td><td>A replica statue, gig tickets, a custom football shirt, a trip to Florence or Pembrokeshire</td></tr>
   </tbody>
 </table>
@@ -300,7 +305,7 @@ export const posts = [
 `,
     faqs: [
       { q: 'What is a good gift for someone called Dave?', a: 'Gifts that play on the name\'s history work best: a David Bowie or Foo Fighters record, a David Attenborough box set, a small replica of Michelangelo\'s David, daffodil bulbs for St David\'s Day, or a framed print explaining that David means "beloved".' },
-      { q: 'What is a funny gift for a Dave?', a: 'A "World\'s Okayest Dave" T-shirt, a rubber stamp that says DAVE, a "Dave lives here" doormat, or an "Other Dave" desk sign for an office with more than one Dave.' },
+      { q: 'What is a funny gift for a Dave?', a: 'A "World\'s Okayest Dave" T-shirt, a "Dave parking only" sign, socks printed with their face, a framed Certificate of Daveness, a Dave of the Month trophy, or a DAVE rubber stamp. For a laugh that arrives by email, a Society of Daves gift membership.' },
       { q: 'What is a good last-minute gift for Dave?', a: 'Something that arrives by email: a record-shop e-gift card, a playlist of famous Daves, or a Society of Daves gift membership, which can be sent straight away for $6.' },
       { q: 'What do you get a Dave who has everything?', a: 'Something about their name rather than another thing for the shelf: a bench or star named "Dave", the 1993 film Dave, or a Society of Daves gift membership, which brings a newsletter about their own name every month.' },
       { q: 'What can I get a Dave for under $10?', a: 'A box of "HELLO my name is" badges with Dave written on every one, a bag of daffodil bulbs, a printed "Other Dave" desk sign, or a 6-month Society of Daves gift membership for $6.' },
