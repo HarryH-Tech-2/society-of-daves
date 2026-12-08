@@ -1089,6 +1089,18 @@ thead th { border-bottom: 2px solid var(--ink); font-weight: 800; }
   box-shadow: 0 4px 0 var(--ink);
 }
 
+/* "It's not too late" line on the gift page and the homepage gift block */
+.gift-deadline {
+  display: inline-block;
+  margin: 4px 0 20px;
+  padding: 8px 14px;
+  background: var(--highlight);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+  transform: rotate(-1deg);
+}
+
 /* ---------- Gift page ---------- */
 
 .badge-festive .badge-hello { font-size: clamp(2.2rem, 6.5vw, 3.3rem); letter-spacing: 0.02em; }

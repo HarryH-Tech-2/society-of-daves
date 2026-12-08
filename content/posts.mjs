@@ -5,6 +5,60 @@
 
 export const posts = [
   {
+    slug: 'is-david-martinez-a-netrunner-cyberpunk-edgerunners',
+    cta: 'gift', // readers are mostly fans and gift-buyers, not Daves
+    title: 'Is David Martinez a netrunner? Cyberpunk: Edgerunners explained',
+    description: 'No. David Martinez isn\'t a netrunner: his edge is a military Sandevistan and a rare tolerance for cyberware. Lucy is the netrunner. Who David is, with spoilers.',
+    date: '2026-12-07',
+    dek: 'The Society looks into the most famous David in Night City. Spoilers for the whole first series.',
+    takeaways: [
+      'No, David Martinez is not a netrunner. His edge is a military-grade Sandevistan implant and an unusually high tolerance for cyberware.',
+      'The netrunners in his crew are Lucy and her mentor Kiwi.',
+      'David Martinez and D from Cyberpunk: Edgerunners 2 are different characters who share the name David.',
+    ],
+    body: `
+<p><strong>Is David Martinez a netrunner? No.</strong> The hero of <a href="https://en.wikipedia.org/wiki/Cyberpunk:_Edgerunners">Cyberpunk: Edgerunners</a> fights up close. His edge is a military-grade Sandevistan implant and a body that can take far more cyberware than most people's. The hacking in his crew is done by Lucy, the show's netrunner, and her mentor Kiwi. Here's who David is, from the Society's official position of having opinions about anyone called David.</p>
+<p><strong>Spoiler warning:</strong> this post discusses how the first series ends.</p>
+
+<h2>Who is David Martinez?</h2>
+<p>David Martinez is a street kid in Night City in 2075, and a talented but financially struggling student at the prestigious Arasaka Academy. He lives with his mother, <strong>Gloria Martinez</strong>, a paramedic who sells cyberware from corpses on the black market to pay his tuition.</p>
+<p>In the first episode, Gloria is caught in a drive-by shooting. The Trauma Team arrives but won't treat them because they can't afford it, and she dies in hospital. David finds a military Sandevistan among her things, has it installed by a ripperdoc, and uses it to beat up his school bully. The academy expels him. From there he joins Maine's crew of edgerunners, and eventually leads it.</p>
+
+<h2>Is David a netrunner?</h2>
+<p><strong>No.</strong> A netrunner is a hacker who breaks into systems through the Net. David doesn't do that. His defining traits are his Sandevistan, which lets him move faster than anyone can follow, and his unusually high tolerance for cyberware. Later in the series he takes on Maine's arm implants and finally a military Cyberskeleton.</p>
+<p>The netrunners in the story are <strong>Lucy</strong>, a young netrunner with a mysterious past, and <strong>Kiwi</strong>, the crew's veteran netrunner and Lucy's mentor.</p>
+
+<h2>What is David's last name in Cyberpunk?</h2>
+<p><strong>Martinez.</strong> The show doesn't give a longer name. He isn't the same person as <strong>D</strong>, the netrunner in the sequel, Cyberpunk: Edgerunners 2, who is also called David. They're two different characters who share a first name, and the sequel sets them side by side on purpose. We explain that in <a href="/blog/why-is-d-called-david-cyberpunk-edgerunners-2/">is D David Martinez?</a></p>
+
+<h2>Does David Martinez have a nickname?</h2>
+<p>Not an official one. By the later episodes he has become a renowned edgerunner, which is about as close to a title as Night City gives anyone. Under the Society's rules he's a full member regardless: anyone called David is a Dave, and nicknames are no barrier.</p>
+
+<h2>How does David Martinez's story end?</h2>
+<p>In the final episode, David tells Falco to get Lucy to safety and split the crew's money with her, then stays behind to hold off Adam Smasher. Smasher kills him. Later, Lucy fulfils her dream of travelling to the Moon, but David isn't there with her.</p>
+
+<h2>Who voices David Martinez?</h2>
+<p><strong>KENN</strong> in Japanese and <strong>Zach Aguilar</strong> in the English dub.</p>
+
+<h2>Where can I watch Cyberpunk: Edgerunners?</h2>
+<p>On <strong>Netflix</strong>. The series came out on 13 September 2022: ten episodes made by Studio Trigger with CD Projekt Red, set in the world of the game Cyberpunk 2077. A standalone sequel, Cyberpunk: Edgerunners 2, followed in 2026.</p>
+
+<h2>What does the name David mean?</h2>
+<p>David is a Hebrew name, usually translated as <strong>"beloved"</strong>. Given how the series treats him, that's either touching or very bleak. The full story is in <a href="/blog/what-does-the-name-dave-mean/">what the name Dave means</a>.</p>
+<!-- gift-nudge -->
+`,
+    faqs: [
+      { q: 'Is David Martinez a netrunner?', a: 'No. David Martinez relies on a military-grade Sandevistan implant and an unusually high tolerance for cyberware. The netrunners in his crew are Lucy and Kiwi.' },
+      { q: 'What is David\'s last name in Cyberpunk: Edgerunners?', a: 'Martinez. His mother is Gloria Martinez.' },
+      { q: 'Is David Martinez the same person as D?', a: 'No. D, from Cyberpunk: Edgerunners 2, is a different character who is also called David.' },
+      { q: 'Who voices David Martinez?', a: 'KENN in Japanese and Zach Aguilar in English.' },
+    ],
+    sources: [
+      ['Cyberpunk: Edgerunners, Wikipedia', 'https://en.wikipedia.org/wiki/Cyberpunk:_Edgerunners'],
+    ],
+  },
+
+  {
     slug: 'nicknames-for-david',
     title: 'Nicknames for David: Dave, Davy, Dai and every other short form',
     description: 'The nicknames for David: Dave, Davey, Davy and Davie in English, Dai and Daf in Welsh, plus old and international ones like Daw, Taavi and Dudel, and where each one comes from.',
@@ -85,17 +139,19 @@ export const posts = [
   {
     slug: 'why-is-d-called-david-cyberpunk-edgerunners-2',
     cta: 'gift', // readers are mostly fans and gift-buyers, not Daves
-    title: 'Why is D called David in Cyberpunk: Edgerunners 2?',
-    description: 'D, the netrunner in Cyberpunk: Edgerunners 2, is also called David. Here is who he is, why the name matters, and how he mirrors David Martinez from the first series. Spoilers.',
+    title: 'Is D David Martinez? Why D is called David in Edgerunners 2',
+    description: 'No. D and David Martinez are different characters who share a first name. Who D is, why he\'s called David, and how he mirrors the first series\' hero. Spoilers.',
     date: '2026-11-02',
+    updated: '2026-12-07',
     dek: 'A new Dave has entered Night City. The Society has questions, and one big spoiler warning.',
     takeaways: [
+      'No, D is not David Martinez. They are two different characters who share the first name David.',
       'D, the nomad netrunner in Cyberpunk: Edgerunners 2 (2026), is also called David.',
       'The writers built him as a parallel to David Martinez, the hero of the first Cyberpunk: Edgerunners. Both want revenge, and both go after Arasaka.',
       'The show\'s creators haven\'t given a separate reason for the name. The echo of the first series is the point.',
     ],
     body: `
-<p><strong>D, the netrunner at the centre of <a href="https://en.wikipedia.org/wiki/D_(Cyberpunk:_Edgerunners_2)">Cyberpunk: Edgerunners 2</a>, is also called David.</strong> If that rings a bell, it's meant to. The first series followed a different David, David Martinez, and the new show deliberately sets the two side by side. Here's what we know, from the Society's official position of having opinions about anyone called David.</p>
+<p><strong>Is D David Martinez? No. D and David Martinez are two different characters who happen to share a first name.</strong> D, the netrunner at the centre of <a href="https://en.wikipedia.org/wiki/D_(Cyberpunk:_Edgerunners_2)">Cyberpunk: Edgerunners 2</a>, is also called David. If that rings a bell, it's meant to. The first series followed a different David, David Martinez, and the new show deliberately sets the two side by side. Here's what we know, from the Society's official position of having opinions about anyone called David.</p>
 <p><strong>Spoiler warning:</strong> this post discusses how the second series ends.</p>
 
 <h2>Who is D?</h2>
@@ -107,7 +163,7 @@ export const posts = [
 <p>The biggest spoiler is also the clearest link between them. D eventually learns that the man behind his clan's massacre, Tanaka, was already killed by David Martinez's crew. His revenge was taken before he got there, and that leaves him empty in the final act. Sztybor reportedly wanted D's ending to be more ambiguous and more hopeful than the first David's.</p>
 
 <h2>Is D the same person as David Martinez?</h2>
-<p>No. They're two different characters who share a first name. That's the source of much of the confusion online, and of most of the searches that brought you here.</p>
+<p>No. They're two different characters who share a first name. That's the source of much of the confusion online, and of most of the searches that brought you here. For more on the first David, see <a href="/blog/is-david-martinez-a-netrunner-cyberpunk-edgerunners/">is David Martinez a netrunner?</a></p>
 
 <h2>What does the name David mean?</h2>
 <p>David is a Hebrew name, usually translated as <strong>"beloved"</strong>. That's an interesting choice for two characters whose lives go so badly, and we'd like to think the writers knew it. The full story is in <a href="/blog/what-does-the-name-dave-mean/">what the name Dave means</a>, and the real-life Davids are in <a href="/blog/famous-daves/">famous Daves</a>.</p>
@@ -135,7 +191,7 @@ export const posts = [
     title: 'Gifts for Dave: 30 gift ideas for anyone called Dave or David',
     description: 'The best gifts for someone called Dave or David: personalised, funny and last-minute ideas, sorted by type of Dave and by budget, from a $6 gift membership to a trip to Florence.',
     date: '2026-10-26',
-    updated: '2026-11-08',
+    updated: '2026-12-07',
     listSchema: true,
     dek: 'Every Dave has received a mug that says "Dave". This guide tries harder than that, though we do include the mug.',
     takeaways: [
@@ -147,6 +203,7 @@ export const posts = [
     ],
     body: `
 <p><strong>The best gift for someone called Dave is one that plays on the name itself.</strong> David comes with a lot of famous company (Bowie, Attenborough, Beckham, Michelangelo's statue, the patron saint of Wales) and almost all of it can be turned into a present. Buying for a Dave is harder than it looks, because the obvious ideas have been done to them several times: the mug, the keyring, the joke card that says "Dave" on it. Here are 30 better ideas, sorted by the kind of Dave you're buying for, then by budget. Everything here works for a David, a Davey or a Dai too. Short on time? Jump to <a href="#last-minute">last-minute gifts for Dave</a>.</p>
+<p class="gift-nudge"><strong>Left it late? It's not too late.</strong> A <a href="/gift">Society of Daves gift membership</a> arrives by email, so you can order right up to Christmas Day: we send it on Christmas morning, or straight away if you'd rather. From $6, one payment, nothing renews.</p>
 
 <h2>Personalised gifts for any Dave</h2>
 <p>These work whether your Dave is 9 or 90.</p>
@@ -257,10 +314,10 @@ export const posts = [
 
   {
     slug: 'what-does-the-name-dave-mean',
-    title: 'What does the name Dave mean? Is Dave short for David?',
-    description: 'Yes, Dave is short for David, a Hebrew name usually translated as "beloved". Here is where the name comes from, how it spread, and how Dave became the default nickname.',
+    title: 'Dave name meaning: short for David, which means "beloved"',
+    description: 'The name Dave means "beloved". It\'s short for David, from the Hebrew Dawid. Where the name comes from, how it spread, and how Dave became the default nickname.',
     date: '2026-10-26',
-    updated: '2026-11-02',
+    updated: '2026-12-07',
     dek: 'Short answer: "beloved". Long answer: three thousand years of kings, saints, statues and people in your office.',
     takeaways: [
       'Dave is the short form of David, which comes from the Hebrew name Dawid (דָּוִד), usually translated as "beloved".',
@@ -398,9 +455,10 @@ export const posts = [
   {
     slug: 'famous-daves',
     cta: 'gift', // readers are mostly fans and gift-buyers, not Daves
-    title: 'Famous Daves: the most notable people called Dave and David',
-    description: 'From David Bowie and David Attenborough to Dave Grohl and Michelangelo\'s statue: the notable Daves in music, TV, film, art, sport and history.',
+    title: 'Famous Davids: 20 famous people named David and Dave',
+    description: 'Famous people named David, from David Bowie, David Attenborough and David Beckham to Dave Grohl and Michelangelo\'s statue, in music, TV, film, sport and history.',
     date: '2026-10-26',
+    updated: '2026-12-07',
     dek: 'A roll of honour. None of these Daves are members of the Society, and none have endorsed it. We remain hopeful.',
     takeaways: [
       'Some of the best-known Daves are David Bowie, David Attenborough, Dave Grohl, David Beckham, David Hockney and David Letterman.',

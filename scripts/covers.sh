@@ -19,7 +19,8 @@ render() { # slug, title, top line, badge name, theme
 agent-browser open "about:blank" >/dev/null
 agent-browser set viewport 1200 630 >/dev/null
 
-render why-is-d-called-david-cyberpunk-edgerunners-2 "Why is D called David in Cyberpunk: Edgerunners 2?" "HELLO" "D." cyber
+render why-is-d-called-david-cyberpunk-edgerunners-2 "Is D David Martinez? Why D is called David" "HELLO" "D." cyber
+render is-david-martinez-a-netrunner-cyberpunk-edgerunners "Is David Martinez a netrunner?" "HELLO" "David" cyber
 render gifts-for-daves               "Gifts for Dave: 30 ideas for anyone called Dave or David" "HO HO HO" "Dave"        gifts
 render what-does-the-name-dave-mean  "What does the name Dave mean?"                       "HELLO"    "Beloved"     meaning
 render how-popular-is-the-name-david "How many Davids are there in the world?"             "HELLO"    "13 million"  numbers
