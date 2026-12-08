@@ -114,7 +114,7 @@ Members and gift recipients join the segment automatically when they're added to
 `/board` is a members-only message board. Members sign in by typing their email and clicking the link they're sent (no passwords). It works for anyone with an active subscription or a gift membership that has started. Membership is re-checked daily, so someone who cancels loses access within a day.
 
 - Posts and comments live in Postgres (Neon, added through the Vercel Marketplace, which sets `DATABASE_URL`).
-- `npm run board:setup` creates the tables and, on an empty board, adds the Society's opening threads (posted as "The Society", never as made-up members). Safe to run again.
+- The board creates its tables and the Society's opening threads (posted as "The Society", never as made-up members) by itself the first time it runs on Vercel. `npm run board:setup` does the same from your computer, but needs `DATABASE_URL` copied in by hand, because Vercel won't download Neon's connection string.
 - Environment variables: `BOARD_SECRET` (a long random string that signs sign-in links and cookies) and `BOARD_ADMIN_EMAILS` (comma-separated). Admins can sign in without a membership, delete anything, pin threads and post as "The Society".
 - Members can delete their own posts. Limits: 5 new threads and 30 replies an hour per member.
 

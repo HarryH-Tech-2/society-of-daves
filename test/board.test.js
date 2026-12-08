@@ -164,3 +164,14 @@ test('formatBody makes links clickable without letting HTML through', () => {
   assert.match(out, /<a href="https:\/\/example.com\/a\?b=1" rel="nofollow ugc noopener"/);
   assert.match(out, /&lt;b&gt;bold&lt;\/b&gt;/);
 });
+
+test('setUpBoard adds the Society opening threads once, and never again', async () => {
+  const { setUpBoard, OPENING_THREADS } = await import('../lib/board-seed.js');
+  const store = memoryStore();
+  assert.equal((await setUpBoard(store)).seeded, OPENING_THREADS.length);
+  assert.equal((await setUpBoard(store)).seeded, 0);
+  const posts = await store.listPosts();
+  assert.equal(posts.length, OPENING_THREADS.length);
+  assert.ok(posts.every((p) => p.is_society && p.author_email === null));
+  assert.equal(posts[0].title, 'Welcome to the Dave Board');
+});
