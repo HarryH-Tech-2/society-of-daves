@@ -111,7 +111,8 @@ a:hover { color: var(--red-deep); }
 }
 .masthead nav a:not(.nav-join):hover,
 .masthead nav a:not(.nav-join):focus-visible { background-size: 100% 3px; }
-@media (max-width: 640px) { .masthead nav .optional { display: none; } }
+.masthead nav a { white-space: nowrap; }
+@media (max-width: 760px) { .masthead nav .optional { display: none; } }
 
 /* Join: a chunky red pill with a yellow price tag stuck on, and a
    "Hello, Dave" sticker that pops up on hover */
