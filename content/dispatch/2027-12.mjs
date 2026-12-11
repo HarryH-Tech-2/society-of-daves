@@ -1,7 +1,7 @@
 // The Dave Dispatch, Issue 12: December 2027.
 // Preview:      npm run dispatch -- 2027-12
 // Resend draft: npm run dispatch -- 2027-12 --draft   (never sends; you press Send in Resend)
-// Send it early in December: the gift memberships given last Christmas end on or around 28 December.
+// Goes out on 1 December, before the gift memberships given last Christmas end (on or around 28 December).
 //
 // Text may use simple inline HTML: <b>, <i>, <a href="...">.
 

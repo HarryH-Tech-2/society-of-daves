@@ -22,6 +22,7 @@ api/                    Vercel Functions (server side)
   stripe-webhook.js     POST /api/stripe-webhook -> Stripe events -> Resend list + welcome email
   manage.js             GET  /api/manage        -> redirects to Stripe's customer portal
   cron/daily.js         POST /api/cron/daily    -> delivers and ends gift memberships
+  cron/dispatch.js      POST /api/cron/dispatch -> sends The Dave Dispatch when an issue is due
   board.js              /board, /board/<id>, POST /api/board -> the members' message board
 content/dispatch/       One file per issue of The Dave Dispatch (the monthly newsletter)
 lib/                    The logic behind those functions (tested in test/)
@@ -106,6 +107,8 @@ Each issue is one file, `content/dispatch/YYYY-MM.mjs`. Copy last month's and ch
 - `npm run dispatch -- 2027-01` previews the issue in your browser (`previews/`, not committed).
 - `npm run dispatch -- 2027-01 --draft` also saves it in Resend as a **draft** Broadcast to the "Society of Daves members" segment. Nothing is sent: open Resend → Broadcasts, check it, and press Send or schedule it.
 - `npm run dispatch -- --setup` creates that segment (already done) and prints `RESEND_SEGMENT_ID`.
+
+**Sending is automatic.** `.github/workflows/dispatch.yml` runs every day and calls `/api/cron/dispatch` (same `CRON_SECRET` as the gift job). Each issue goes out at 09:00 UTC on the 1st of its month, or on the issue's own `sendOn` date (March goes on 25 February, before St David's Day). The day before, it books the send in Resend as a scheduled Broadcast, because GitHub often starts scheduled jobs hours late. An issue that's already scheduled, sent or cancelled in Resend is never sent again, and one more than 6 days late is skipped. Edit an issue any time before its send date and the change goes out. New issues must be added to `content/dispatch/index.mjs`. To check what it would do without sending, run the workflow by hand from the Actions tab with "dry run" ticked.
 
 Members and gift recipients join the segment automatically when they're added to Resend. The email greets each reader by first name and has Resend's unsubscribe link in the footer.
 

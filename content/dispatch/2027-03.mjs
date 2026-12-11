@@ -1,7 +1,7 @@
 // The Dave Dispatch, Issue 3: March 2027.
 // Preview:      npm run dispatch -- 2027-03
 // Resend draft: npm run dispatch -- 2027-03 --draft   (never sends; you press Send in Resend)
-// Send it by the end of February, so it lands before St David's Day on Monday 1 March.
+// Sent on 25 February (sendOn below), so it lands before St David's Day on Monday 1 March.
 //
 // Text may use simple inline HTML: <b>, <i>, <a href="...">.
 
@@ -9,6 +9,7 @@ export default {
   number: 3,
   slug: '2027-03',
   month: 'March 2027',
+  sendOn: '2027-02-25',
   subject: "HAPPY ST DAVID'S DAY (The Dave Dispatch, Issue 3)",
   preheader: 'Monday 1 March is the one day a year a whole country celebrates a Dave. Daffodils at the ready.',
 

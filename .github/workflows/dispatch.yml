@@ -1,0 +1,34 @@
+# Sends The Dave Dispatch, the monthly newsletter, to members.
+#
+# It checks every day, but only sends once a month: each issue in
+# content/dispatch/ goes out at 09:00 UTC on the 1st of its month (or the
+# issue's own sendOn date). The day before, it books the send in Resend, because
+# GitHub often starts scheduled jobs hours late. An issue is never sent twice.
+#
+# Uses the same CRON_SECRET secret as the daily gift job. To check what it would
+# do without sending, run it by hand from the Actions tab with "dry run" ticked.
+
+name: Monthly Dave Dispatch
+
+on:
+  schedule:
+    - cron: "30 5 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (show what would be sent, send nothing)"
+        type: boolean
+        default: true
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send the Dispatch if an issue is due
+        env:
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+          SITE_URL: https://societyofdaves.com
+          DRY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '?dry=1' || '' }}
+        run: |
+          curl -sS --fail-with-body -X POST "$SITE_URL/api/cron/dispatch$DRY" -H "Authorization: Bearer $CRON_SECRET"
+          echo
