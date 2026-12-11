@@ -27,6 +27,7 @@ render how-popular-is-the-name-david "How many Davids are there in the world?"  
 render famous-daves                  "Famous Daves: the most notable people called Dave"   "HELLO"    "Famous"      famous
 render david-in-other-languages      "David in Welsh is Dafydd: David in other languages"  "HELLO"    "Dafydd"      languages
 render st-davids-day                 "St David's Day 2027: Monday 1 March"                 "HELLO"    "Dewi"        wales
+render st-davids-day-gifts           "St David's Day gifts: 18 ideas for 1 March"          "HELLO"    "Dave"        wales
 render nicknames-for-david           "Nicknames for David: Dave, Davy, Dai and the rest"   "HELLO"    "Davo"        nicknames
 render happy-birthday-dave          "Happy birthday, Dave: 40 birthday messages"         "PARTY!"   "Dave"        gift
 render dave-jokes                   "Dave jokes: 30 jokes and puns about the name Dave"  "HELLO"    "Ha ha"       classic

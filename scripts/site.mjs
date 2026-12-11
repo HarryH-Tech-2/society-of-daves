@@ -1,4 +1,5 @@
 import { CONSENT_COUNTRIES } from '../lib/consent.js';
+import { S } from '../content/seasons.mjs';
 
 // Shared page pieces for generated pages (blog, posts). The homepage and
 // legal pages are hand-written HTML in public/ and use the same markup.
@@ -169,7 +170,7 @@ export const giftCta = () => `<aside class="cta-band cta-gift" aria-labelledby="
   <div class="dave-wall" aria-hidden="true"></div>
   <div class="cta-inner">
     <h2 id="cta-title">Know a Dave? Sign them up</h2>
-    <p>Give the Dave in your life a gift membership: The Dave Dispatch, a monthly email about their own name. $6 for 6 months, paid once, and nothing renews. We can send it on Christmas morning with your message.</p>
+    <p>Give the Dave in your life a gift membership: The Dave Dispatch, a monthly email about their own name. $6 for 6 months, paid once, and nothing renews. ${S.giftCtaLine}</p>
     <a class="button" href="/gift">Give a Dave a membership</a>
     <p class="cta-alt">Are you a Dave yourself? <a href="/#join">Join for $1 a month</a>.</p>
   </div>

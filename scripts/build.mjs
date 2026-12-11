@@ -7,6 +7,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { posts } from '../content/posts.mjs';
 import { images } from '../content/images.mjs';
+import { S, SEASON } from '../content/seasons.mjs';
 import {
   SITE, esc, stripTags, head, header, footer, footerHtml, joinCta, giftCta, giftNudge, faqList, faqSchema, organization, daveChart, GOOGLE_TAG,
 } from './site.mjs';
@@ -291,13 +292,24 @@ function fillRegion(html, name, content) {
   return html.replace(re, (_, open, close) => `${open}\n${content}\n${close}`);
 }
 
+// Fills every <!-- build:season-NAME --> region with this season's wording
+// (content/seasons.mjs), keeping the page's indentation.
+function fillSeasons(html, file) {
+  return html.replace(/^([ \t]*)<!-- build:season-([\w-]+) -->[\s\S]*?<!-- \/build:season-\2 -->/gm, (_, indent, name) => {
+    const content = S.html[name];
+    if (content === undefined) throw new Error(`${file}: no "${name}" wording for the ${SEASON} season in content/seasons.mjs`);
+    return `${indent}<!-- build:season-${name} -->\n${indent}${content}\n${indent}<!-- /build:season-${name} -->`;
+  });
+}
+
 // Refreshes the generated regions of a hand-written page. The FAQ structured
 // data is built from the page's visible FAQ, so the two never drift apart.
 async function buildPage(file, { ld = [], regions = {} }) {
   const path = join(PUBLIC, file);
-  let html = await readFile(path, 'utf8');
+  let html = fillSeasons(await readFile(path, 'utf8'), file);
 
-  const faqBlock = html.match(/<!-- faq:start -->([\s\S]*?)<!-- faq:end -->/)?.[1] || '';
+  const faqBlock = (html.match(/<!-- faq:start -->([\s\S]*?)<!-- faq:end -->/)?.[1] || '')
+    .replace(/<!-- \/?build:season-[\w-]+ -->/g, '');
   const faqs = [...faqBlock.matchAll(/<summary>([\s\S]*?)<\/summary>\s*<div class="faq-body">([\s\S]*?)<\/div>/g)]
     .map(([, q, a]) => ({ q: stripTags(q), a: stripTags(a) }));
 
@@ -330,7 +342,7 @@ const FOOTER_BLOCK = /<footer class="footer">[\s\S]*?<\/footer>/;
 const tagUpToConfig = GOOGLE_TAG.slice(0, GOOGLE_TAG.lastIndexOf('\n'));
 for (const file of ['index.html', 'gift.html', 'gift-sent.html', 'welcome.html', 'privacy.html', 'terms.html']) {
   const path = join(PUBLIC, file);
-  const html = await readFile(path, 'utf8');
+  const html = fillSeasons(await readFile(path, 'utf8'), file);
   if (!GTAG_BLOCK.test(html)) throw new Error(`${file} is missing the Google tag`);
   if (!FOOTER_BLOCK.test(html)) throw new Error(`${file} is missing the footer`);
   await writeFile(path, html.replace(GTAG_BLOCK, () => tagUpToConfig).replace(FOOTER_BLOCK, () => footerHtml));
@@ -341,4 +353,4 @@ await write('sitemap.xml', renderSitemap());
 await write('rss.xml', renderRss());
 await write('llms.txt', renderLlms());
 
-console.log(`Built ${posts.length} posts, blog index, sitemap, RSS, llms.txt; homepage FAQ schema has ${faqCount} questions.`);
+console.log(`Season: ${SEASON}. Built ${posts.length} posts, blog index, sitemap, RSS, llms.txt; homepage FAQ schema has ${faqCount} questions.`);

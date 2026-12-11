@@ -1,0 +1,35 @@
+# Rebuilds the site when a new selling season starts (lib/season.js), so the
+# gift wording changes on its own: last-minute Christmas from 18 December,
+# birthdays from 26 December, St David's Day from 1 February, and the rest of
+# the year from 2 March.
+#
+# It does this with an empty commit to main, which Vercel deploys like any other
+# push. The build reads today's date and picks the season. Keep the dates here
+# in step with lib/season.js.
+#
+# Because it commits to main, pull before you next push from your own machine.
+
+name: Seasonal rebuild
+
+on:
+  schedule:
+    - cron: "5 0 18 12 *"
+    - cron: "5 0 26 12 *"
+    - cron: "5 0 1 2 *"
+    - cron: "5 0 2 3 *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Commit to trigger a Vercel rebuild
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --allow-empty -m "Seasonal rebuild ($(date -u +%Y-%m-%d))"
+          git push

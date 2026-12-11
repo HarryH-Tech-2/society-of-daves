@@ -100,6 +100,23 @@ Setup:
 
 **Watch the Resend limits before Christmas.** The free plan sends at most 100 emails a day. If more than about 90 gifts are booked for Christmas Day, upgrade to Resend Pro ($20/month) for December, or some gifts will be delayed until the job runs again on 26 December.
 
+## Seasonal gift wording
+
+The gift wording follows the selling season: page titles, the gift page, the homepage gift box, the gift guide, and the gift box at the end of posts.
+
+| Season | From | Leads with |
+|---|---|---|
+| `christmas` | 1 Nov 2026 | Christmas gift, delivered on Christmas morning |
+| `last-minute` | 18 Dec | Last-minute: it arrives by email, order up to Christmas Day |
+| `new-year` | 26 Dec | Birthdays, any day; Christmas delivery hidden, "Straight away" preselected |
+| `st-davids` | 1 Feb 2027 | St David's Day, Monday 1 March |
+| `evergreen` | 2 Mar 2027 | Birthdays, any day |
+
+- The dates are in `lib/season.js`. The wording is in `content/seasons.mjs`, and it fills the `<!-- build:season-NAME -->` regions in `index.html`, `gift.html` and `gift-sent.html`.
+- The build picks the season from today's date. `SEASON=st-davids npm run build` builds a particular season to preview it. Run plain `npm run build` before committing.
+- `.github/workflows/season.yml` pushes an empty commit to main on each start date, so Vercel rebuilds with the new season. Pull before you next push. Keep its dates in step with `lib/season.js`.
+- Before November 2027, add the next Christmas: new dates in `lib/season.js`, the workflow, and the year-specific wording (for example "Friday 25 December 2026").
+
 ## The Dave Dispatch (monthly newsletter)
 
 Each issue is one file, `content/dispatch/YYYY-MM.mjs`. Copy last month's and change the words. `lib/dispatch-email.js` turns it into the "Tabloid" email: red masthead, lead story, the Dave stat, Dave of the Month, In brief, a members' board plug, blog links, and the yellow "forward this" strip.

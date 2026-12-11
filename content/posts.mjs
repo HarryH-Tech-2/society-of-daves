@@ -3,6 +3,8 @@
 // `faqs` render as dropdowns and as FAQPage structured data.
 // After editing, run `npm run build`.
 
+import { S } from './seasons.mjs';
+
 export const posts = [
   {
     slug: 'happy-birthday-dave',
@@ -384,11 +386,9 @@ export const posts = [
   {
     slug: 'gifts-for-daves',
     cta: 'gift', // readers are mostly fans and gift-buyers, not Daves
-    // Christmas wording for December. In early January, switch back to:
-    //   title: 'Gifts for Dave: 35 gift ideas for anyone called Dave or David',
-    //   description: 'The best gifts for someone called Dave or David: personalised, funny and last-minute ideas, sorted by type of Dave and by budget, from a $6 gift membership to a trip to Florence.',
-    title: 'Gifts for Dave: 35 Christmas gift ideas for a Dave or David',
-    description: 'Christmas gifts for anyone called Dave or David: funny, personalised and last-minute ideas by budget, from a $6 gift membership to a trip to Florence.',
+    // The title, description and gift wording follow the season (content/seasons.mjs).
+    title: S.guideTitle,
+    description: S.guideDescription,
     date: '2026-10-26',
     updated: '2026-12-07',
     listSchema: true,
@@ -398,11 +398,11 @@ export const posts = [
       'Under $10: name badges, daffodil bulbs, a Society of Daves gift membership ($6). $10 to $50: vinyl, a box set, a personalised mug. Bigger: a trip to Florence or St Davids in Wales.',
       'Funny gifts for Dave: a "World\'s Okayest Dave" T-shirt, a "Dave parking only" sign, socks printed with their face, or a Dave of the Month trophy for the office.',
       'Last-minute gifts that arrive instantly: a Society of Daves gift membership by email, a record-shop e-gift card, or a playlist of famous Daves.',
-      'Good dates for a Dave gift: their birthday, Christmas (Friday 25 December 2026) and St David\'s Day (Monday 1 March 2027).',
+      S.guideDates,
     ],
     body: `
 <p><strong>The best gift for someone called Dave is one that plays on the name itself.</strong> David comes with a lot of famous company (Bowie, Attenborough, Beckham, Michelangelo's statue, the patron saint of Wales) and almost all of it can be turned into a present. Buying for a Dave is harder than it looks, because the obvious ideas have been done to them several times: the mug, the keyring, the joke card that says "Dave" on it. Here are 35 better ideas, sorted by the kind of Dave you're buying for, then by budget. Everything here works for a David, a Davey or a Dai too. Want a laugh? Jump to <a href="#funny">funny gifts for Dave</a>. Short on time? Jump to <a href="#last-minute">last-minute gifts for Dave</a>.</p>
-<p class="gift-nudge"><strong>Left it late? It's not too late.</strong> A <a href="/gift">Society of Daves gift membership</a> arrives by email, so you can order right up to Christmas Day: we send it on Christmas morning, or straight away if you'd rather. From $6, one payment, nothing renews.</p>
+<p class="gift-nudge">${S.guideNudge}</p>
 
 <h2>Personalised gifts for any Dave</h2>
 <p>These work whether your Dave is 9 or 90.</p>
@@ -454,7 +454,7 @@ export const posts = [
 </ol>
 
 <h2>Gifts for the Welsh (or Welsh-curious) Dave</h2>
-<p>Saint David is the patron saint of Wales, which gives every Dave a reason to celebrate on 1 March. Our <a href="/blog/st-davids-day/">guide to St David's Day</a> has the full story.</p>
+<p>Saint David is the patron saint of Wales, which gives every Dave a reason to celebrate on 1 March. Our <a href="/blog/st-davids-day/">guide to St David's Day</a> has the full story, and we have a whole list of <a href="/blog/st-davids-day-gifts/">St David's Day gifts</a>.</p>
 <ol start="26">
   <li><strong>Daffodil bulbs.</strong> The daffodil is a symbol of Wales and of St David's Day. Plant the bulbs in autumn and they'll flower around 1 March, so the gift arrives on time.</li>
   <li><strong><a href="https://en.wikipedia.org/wiki/Welsh_cake">Welsh cakes</a>.</strong> These griddle-cooked cakes are eaten all year, and especially on St David's Day. Bake some, or buy a tin.</li>
@@ -472,14 +472,14 @@ export const posts = [
 <ol start="31">
   <li><strong>A star, a brick or a bench named "Dave".</strong> Many charities and parks offer a memorial or sponsorship plaque. A bench that just says "Dave" will confuse passers-by for decades.</li>
   <li><strong>A copy of the film <a href="https://en.wikipedia.org/wiki/Dave_(film)"><i>Dave</i></a> (1993).</strong> Kevin Kline plays an ordinary man who is asked to stand in for the US President, because he looks exactly like him. It's a feel-good film about the hidden potential of every Dave.</li>
-  <li><strong>A Society of Daves gift membership.</strong> Six months for $6 or a year for $12, paid once. We email it to them on Christmas morning with your message, then they get The Dave Dispatch, a monthly newsletter about their own name. Nothing renews, and they never need to cancel. <a href="/gift">Give a gift membership</a>.</li>
+  <li><strong>A Society of Daves gift membership.</strong> Six months for $6 or a year for $12, paid once. ${S.guideMembershipWhen}, then they get The Dave Dispatch, a monthly newsletter about their own name. Nothing renews, and they never need to cancel. <a href="/gift">Give a gift membership</a>.</li>
 </ol>
 
 <h2 id="last-minute">Last-minute gifts for Dave</h2>
 <p>Forgot? These arrive the same day, by email or by link, so nobody needs to know.</p>
 <ol start="34">
   <li><strong>A record-shop e-gift card, labelled "The Dave Record Fund".</strong> Pair it with a list of the Bowie, Grohl and Brubeck albums from the music section above.</li>
-  <li><strong>A playlist of famous Daves.</strong> Bowie, Dave Grohl, Dave Brubeck, David Byrne, David Gilmour and Dave Matthews, shared as a link with a short note. It's free and it takes ten minutes. If you want something to arrive in their inbox too, a <a href="/gift">Society gift membership</a> can be sent "straight away" as well as on Christmas morning.</li>
+  <li><strong>A playlist of famous Daves.</strong> Bowie, Dave Grohl, Dave Brubeck, David Byrne, David Gilmour and Dave Matthews, shared as a link with a short note. It's free and it takes ten minutes. If you want something to arrive in their inbox too, a <a href="/gift">Society gift membership</a> ${S.guidePlaylistWhen}.</li>
 </ol>
 
 <h2>Gifts for a David who isn't a Dave</h2>
@@ -507,7 +507,7 @@ export const posts = [
       { q: 'What can I get a Dave for under $10?', a: 'A box of "HELLO my name is" badges with Dave written on every one, a bag of daffodil bulbs, a printed "Other Dave" desk sign, or a 6-month Society of Daves gift membership for $6.' },
       { q: 'Do these gift ideas work for someone called David?', a: 'Yes. They are all based on the name David, so they suit a David, Dave, Davey or Dai. For a Welsh David, use Dafydd or Dewi on anything personalised.' },
       { q: 'When is St David\'s Day?', a: 'St David\'s Day is on 1 March every year; in 2027 it falls on a Monday. It celebrates Saint David, the patron saint of Wales, and it\'s a good excuse to give any Dave a small present.' },
-      { q: 'Can I give someone a Society of Daves membership?', a: 'Yes. A <a href="/gift">gift membership</a> is $6 for 6 months or $12 for 12 months, paid once. We email it to them on Christmas Day, straight away, or on a date you choose, with your message. Nothing renews.' },
+      { q: 'Can I give someone a Society of Daves membership?', a: 'Yes. A <a href="/gift">gift membership</a> is $6 for 6 months or $12 for 12 months, paid once. ' + S.guideFaqWhen + ' Nothing renews.' },
     ],
     sources: [
       ['Galleria dell\'Accademia, Florence', 'https://www.galleriaaccademiafirenze.it/en/'],
@@ -897,7 +897,7 @@ export const posts = [
   <li>Do one little thing, as Saint David would have wanted.</li>
   <li>Send a Dave you know a message. There's always one.</li>
 </ol>
-<p>Looking for a present? Our <a href="/blog/gifts-for-daves/">gift guide for Daves</a> has a section for St David's Day, and a <a href="/gift">Society gift membership</a> can be scheduled to arrive on 1 March. Curious what Saint David is called in other languages? See <a href="/blog/david-in-other-languages/">David in other languages</a>.</p>
+<p>Looking for a present? See our <a href="/blog/st-davids-day-gifts/">18 St David's Day gift ideas</a>, or the <a href="/blog/gifts-for-daves/">gift guide for Daves</a>. A <a href="/gift">Society gift membership</a> can be scheduled to arrive on 1 March. Curious what Saint David is called in other languages? See <a href="/blog/david-in-other-languages/">David in other languages</a>.</p>
 `,
     faqs: [
       { q: 'When is St David\'s Day?', a: 'St David\'s Day is on 1 March every year. In 2027 it falls on a Monday.' },
@@ -911,6 +911,87 @@ export const posts = [
       ['Saint David, Wikipedia', 'https://en.wikipedia.org/wiki/Saint_David'],
       ['Saint David\'s Day, Wikipedia', 'https://en.wikipedia.org/wiki/Saint_David%27s_Day'],
       ['St Davids, Wikipedia', 'https://en.wikipedia.org/wiki/St_Davids'],
+    ],
+  },
+
+  {
+    slug: 'st-davids-day-gifts',
+    cta: 'gift', // readers are buying for someone else
+    title: 'St David\'s Day gifts: 18 ideas for 1 March, for any Dave or David',
+    description: 'St David\'s Day gift ideas for Monday 1 March 2027: daffodils, Welsh cakes, a lovespoon, Welsh whisky, a weekend in St Davids and more, plus gifts for anyone called Dave or David.',
+    date: '2026-12-11',
+    updated: '2026-12-11',
+    listSchema: true,
+    dek: 'One day a year, the whole of Wales celebrates a Dave. Here is what to give him.',
+    takeaways: [
+      'St David\'s Day is on 1 March every year. In 2027 it falls on a Monday.',
+      'Classic St David\'s Day gifts are Welsh: daffodils, Welsh cakes, bara brith, a carved lovespoon, a Welsh blanket or a bottle of Welsh whisky.',
+      'For anyone called David, Dave or Dafydd, it\'s their name day in all but name. A gift that plays on the name, such as a Society of Daves gift membership booked for 1 March, lands well.',
+      'Big gift-giving isn\'t a St David\'s Day tradition. A small, thoughtful present goes further than an expensive one.',
+    ],
+    body: `
+<p><strong>The best St David's Day gifts are small and Welsh: a bunch of daffodils, a tin of Welsh cakes, a carved lovespoon or a bottle of Welsh whisky.</strong> St David's Day falls on 1 March every year (a Monday in 2027) and celebrates Saint David, the patron saint of Wales. It isn't a big present-giving day like Christmas. Most people mark it with daffodils, Welsh food and a parade, so a small gift feels generous rather than expected. And if the person you're buying for is called David, Dave, Dai or Dafydd, it's the one day a year a whole country celebrates their name. Here are 18 ideas, from the traditional to the slightly silly.</p>
+<p class="gift-nudge"><strong>Buying for a Dave?</strong> A <a href="/gift">Society of Daves gift membership</a> can be booked to arrive by email on the morning of 1 March, with your message: The Dave Dispatch, a monthly newsletter about their own name. From $6, one payment, nothing renews.</p>
+
+<h2>Daffodils and leeks</h2>
+<p>The two symbols of Wales and of the day. Our <a href="/blog/st-davids-day/">guide to St David's Day</a> explains why.</p>
+<ol>
+  <li><strong>A bunch of daffodils.</strong> The simplest St David's Day gift there is, and in early March they're in every supermarket and florist.</li>
+  <li><strong>Daffodil bulbs for next year.</strong> Plant them in the autumn and they'll flower around 1 March. It's a present that turns up again every spring.</li>
+  <li><strong>A leek.</strong> The other national symbol. Wearing one is traditional. Giving one, beautifully wrapped, is funnier.</li>
+</ol>
+<!-- figure:daffodils -->
+
+<h2>Welsh food and drink</h2>
+<ol start="4">
+  <li><strong><a href="https://en.wikipedia.org/wiki/Welsh_cake">Welsh cakes</a>.</strong> Griddle-cooked, dusted with sugar and eaten all year, but especially on 1 March. Bake a batch or buy a tin.</li>
+  <li><strong><a href="https://en.wikipedia.org/wiki/Bara_brith">Bara brith</a>.</strong> A Welsh fruit loaf whose name means "speckled bread". Best sliced and buttered.</li>
+  <li><strong>A Welsh cheese board.</strong> Start with <a href="https://en.wikipedia.org/wiki/Caerphilly_cheese">Caerphilly</a>, a crumbly cheese named after the town where it was first made, and add some Welsh butter and oatcakes.</li>
+  <li><strong>A Welsh rarebit kit.</strong> Strong cheese, ale, mustard and good bread, with the recipe written on a card. It's cheese on toast, upgraded.</li>
+  <li><strong>A bottle of Welsh whisky.</strong> <a href="https://en.wikipedia.org/wiki/Penderyn_distillery">Penderyn</a>, in the Brecon Beacons, is the best-known Welsh distillery.</li>
+</ol>
+<!-- figure:welshCakes -->
+
+<h2>Something Welsh for the home</h2>
+<ol start="9">
+  <li><strong>A Welsh lovespoon.</strong> A <a href="https://en.wikipedia.org/wiki/Lovespoon">lovespoon</a> is a carved wooden spoon, traditionally given as a token of love, with each carved symbol carrying a meaning. It's the most traditional Welsh gift there is.</li>
+  <li><strong>A Welsh blanket.</strong> Traditional woven wool blankets in bold patterns. They're warm, they last for decades, and they look good on the back of a sofa.</li>
+  <li><strong>A Welsh flag for the window.</strong> Y Ddraig Goch, the red dragon. Every Dave deserves to fly one on 1 March.</li>
+  <li><strong>A card or mug that says "Dydd Gŵyl Dewi Hapus".</strong> That's "Happy St David's Day" in Welsh. Practise saying it before you hand it over.</li>
+  <li><strong>A copy of <a href="https://en.wikipedia.org/wiki/Mabinogion">the Mabinogion</a>.</strong> The great collection of medieval Welsh stories, full of kings, giants and magic. Plenty of modern translations are easy to read.</li>
+</ol>
+
+<h2>Experiences</h2>
+<ol start="14">
+  <li><strong>A weekend in St Davids, Pembrokeshire.</strong> The city is named after the saint, and <a href="https://www.stdavidscathedral.org.uk/">St Davids Cathedral</a> stands where his monastery was. It's the most on-brand short break a Dave can take.</li>
+  <li><strong>A Wales rugby match.</strong> The <a href="https://en.wikipedia.org/wiki/Six_Nations_Championship">Six Nations</a> usually runs through February and March, so there's often a Wales game close to St David's Day. Tickets if you're feeling generous, snacks for the sofa if you're not.</li>
+  <li><strong>A first step into Welsh.</strong> Free language apps such as Duolingo have a Welsh course. Pair it with a pocket phrasebook and the first lesson is a present.</li>
+</ol>
+
+<h2>Gifts for a David, Dave or Dafydd</h2>
+<p>1 March is about Saint David, so anyone who shares his name gets a little extra. Our main <a href="/blog/gifts-for-daves/">gift guide for Daves</a> has 35 more ideas.</p>
+<ol start="17">
+  <li><strong>Something personalised in Welsh.</strong> A mug, print or badge with <strong>Dafydd</strong> or <strong>Dewi</strong>, the Welsh forms of David. Our guide to <a href="/blog/david-in-other-languages/">David in other languages</a> has the spellings.</li>
+  <li><strong>A Society of Daves gift membership.</strong> Six months for $6 or a year for $12, paid once. Choose 1 March as the delivery date and we email it to them that morning with your message. Then The Dave Dispatch arrives every month, and nothing renews. <a href="/gift">Give a gift membership</a>.</li>
+</ol>
+
+<h2>Last-minute St David's Day gifts</h2>
+<p>Forgot? Daffodils from the supermarket on the way home always count. If you want something that arrives in their inbox on the day, a <a href="/gift">Society gift membership</a> can be sent straight away, or booked for 1 March.</p>
+`,
+    faqs: [
+      { q: 'When is St David\'s Day 2027?', a: 'St David\'s Day is on 1 March every year. In 2027 it falls on Monday 1 March.' },
+      { q: 'Do people give gifts on St David\'s Day?', a: 'Not in a big way. Most people mark the day with daffodils, Welsh food, concerts and parades. A small gift, such as daffodils or Welsh cakes, is a thoughtful extra rather than an expectation.' },
+      { q: 'What is a traditional Welsh gift?', a: 'A carved wooden lovespoon is the classic. Welsh blankets, Welsh cakes, bara brith and Welsh whisky are popular too.' },
+      { q: 'How do you say Happy St David\'s Day in Welsh?', a: 'Dydd Gŵyl Dewi Hapus.' },
+      { q: 'What can I give someone called David on St David\'s Day?', a: 'Something that plays on the name: a mug or print with Dafydd or Dewi on it, or a <a href="/gift">Society of Daves gift membership</a> booked to arrive on 1 March.' },
+    ],
+    sources: [
+      ['Saint David\'s Day, Wikipedia', 'https://en.wikipedia.org/wiki/Saint_David%27s_Day'],
+      ['Welsh cake, Wikipedia', 'https://en.wikipedia.org/wiki/Welsh_cake'],
+      ['Bara brith, Wikipedia', 'https://en.wikipedia.org/wiki/Bara_brith'],
+      ['Lovespoon, Wikipedia', 'https://en.wikipedia.org/wiki/Lovespoon'],
+      ['Penderyn distillery, Wikipedia', 'https://en.wikipedia.org/wiki/Penderyn_distillery'],
+      ['Mabinogion, Wikipedia', 'https://en.wikipedia.org/wiki/Mabinogion'],
     ],
   },
 ];
