@@ -338,7 +338,9 @@ export const posts = [
     slug: 'why-is-d-called-david-cyberpunk-edgerunners-2',
     cta: 'gift', // readers are mostly fans and gift-buyers, not Daves
     title: 'Is D David Martinez? Why D is called David in Edgerunners 2',
-    description: 'No. D and David Martinez are different characters who share a first name. Who D is, why he\'s called David, and how he mirrors the first series\' hero. Spoilers.',
+    // Deliberately doesn't give the answer away: an answer in the search
+    // result meant almost nobody clicked (2,030 appearances, 1 click, Sep to Dec 2026).
+    description: 'Are D and David Martinez the same person in Cyberpunk: Edgerunners 2? What the show reveals about D, why he\'s called David, and how his story mirrors the first series. Spoilers.',
     date: '2026-11-02',
     updated: '2026-12-07',
     dek: 'A new Dave has entered Night City. The Society has questions, and one big spoiler warning.',
